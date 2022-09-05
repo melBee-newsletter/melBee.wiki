@@ -13,4 +13,7 @@
 # Backend
 
 * Python
-* Backend Framework
+* FastAPI
+
+Authentication
+* Firebase
