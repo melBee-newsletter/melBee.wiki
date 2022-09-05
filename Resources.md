@@ -1,4 +1,6 @@
 # Frontend
+## Text Editing APIs
+- [tiny](https://www.tiny.cloud/)
 
 ## Design System
 - [Atomic Design Principles & Methodology 101 by Adobe XD](https://xd.adobe.com/ideas/process/ui-design/atomic-design-principles-methodology-101/)
