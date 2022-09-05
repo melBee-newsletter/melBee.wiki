@@ -5,7 +5,7 @@
 - [tiny](https://www.tiny.cloud/)
 
 ### Draggable Components
-https://www.npmjs.com/package/react-draggable
+- https://www.npmjs.com/package/react-draggable
 
 ### Design System
 - [Atomic Design Principles & Methodology 101 by Adobe XD](https://xd.adobe.com/ideas/process/ui-design/atomic-design-principles-methodology-101/)
