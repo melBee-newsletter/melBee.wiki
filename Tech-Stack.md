@@ -19,7 +19,7 @@
 
 # Frontend Framework
 * React
-* Bootstrap
+* Bootstrap if pressed for time
 
 # Backend Framework
 * Fast API
