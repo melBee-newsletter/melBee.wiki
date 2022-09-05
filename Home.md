@@ -1,5 +1,3 @@
 Welcome to the melBee wiki!
 
-This is the first project created by Team MeruMeru.
-
-Please enjoy your time!
+melBee is a highly customizable, easy to use newsletter template maker.
