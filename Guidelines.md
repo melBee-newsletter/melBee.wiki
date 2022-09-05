@@ -1,4 +1,4 @@
-# Code Working Hours:
+# Core Working Hours:
 *  Class Hours (09:00~ 17:00 Mon-Thu, 09:00~12:30 Fri)
 
 # Additional Working Hours:
