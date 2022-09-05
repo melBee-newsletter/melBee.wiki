@@ -1,4 +1,4 @@
-# First project from MeruMeru, melBee!
+# Team MeruMeru
 
 Welcome to the melBee wiki!
 
