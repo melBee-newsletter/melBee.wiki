@@ -18,6 +18,7 @@
 * Firebase
 
 # Frontend Framework
+* Google Analytics
 * React
 * Bootstrap if pressed for time
 
