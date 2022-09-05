@@ -1,8 +1,8 @@
 # Code Working Hours:
-### * Class Hours (09:00~ 17:00 Mon-Thu, 09:00~12:30 Fri)
+* ###  Class Hours (09:00~ 17:00 Mon-Thu, 09:00~12:30 Fri)
 
 # Additional Working Hours:
-* ###Depending on the workflow, we may discuss for additional working hours over the weekend. To be determined by Friday/
+* ### Depending on the workflow, we may discuss for additional working hours over the weekend. To be determined by Friday/
 
 # Communication Tools:
 * ### Dedicated Slack Channel for main communications
