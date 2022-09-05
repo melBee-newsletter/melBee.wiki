@@ -18,9 +18,11 @@
 * Firebase
 
 # Frontend Framework
-* Google Analytics
 * React
 * Bootstrap if pressed for time
 
 # Backend Framework
 * Fast API
+
+# Data Analysis
+* Google Analytics
