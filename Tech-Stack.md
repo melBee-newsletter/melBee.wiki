@@ -2,6 +2,8 @@
 
 * JavaScript
 * TypeScript
+* HTML
+* CSS
 
 
 # Deployment
