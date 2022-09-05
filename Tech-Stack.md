@@ -8,12 +8,18 @@
 
 # Deployment
 
-* Python
+* AWS (Heroku as backup)
 
 # Backend
 
 * Python
-* FastAPI
 
 # Authentication
 * Firebase
+
+# Frontend Framework
+* React
+* Bootstrap
+
+# Backend Framework
+* Fast API
