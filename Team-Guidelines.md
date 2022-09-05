@@ -1,6 +1,6 @@
 # Core Working Hours:
 *  Class Hours (09:00~ 17:00 Mon-Thu, 09:00~12:30 Fri)
-###  Break Time : 15 minutes at 10:45 & 15:15
+*  Break Time : 15 minutes at 10:45 & 15:15
 
 # Additional Working Hours:
 * Depending on the workflow, we may discuss for additional working hours over the weekend. To be determined by Friday
