@@ -24,5 +24,8 @@
 # Backend Framework
 * Fast API
 
+# Image Upload
+* Firebase
+
 # Data Analysis
 * Google Analytics
