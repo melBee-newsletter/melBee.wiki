@@ -16,6 +16,9 @@
 ## Backend
 ### FastAPI
 - [FastAPI - First Steps](https://fastapi.tiangolo.com/tutorial/first-steps/)
+
+### Email Sender
+- [send-email-using-python-tutorial - send-html-with-attachment-emails](https://www.justintodata.com/send-email-using-python-tutorial/#send-html-with-attachment-emails)
 ### Test
 - [pytest](https://docs.pytest.org/en/7.1.x/)
 - [[Python]FastAPIテスト方法 メモ](https://qiita.com/KWS_0901/items/58c54970f13ba9b6edd9)
