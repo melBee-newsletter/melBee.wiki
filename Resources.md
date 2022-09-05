@@ -10,6 +10,7 @@
   - We can get to know what the design systems in big tech look like
 
 ### Others
+- [The contenteditable global attribute by MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/contenteditable)
 - [The Ultimate Guide to CSS](https://www.campaignmonitor.com/css/columns/column-gap/)
   - A complete breakdown of the CSS support for the most popular mobile, web and desktop email clients on the planet
 
