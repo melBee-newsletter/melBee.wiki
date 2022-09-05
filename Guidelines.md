@@ -8,3 +8,6 @@
 * Dedicated Slack Channel for main communications
 * Project Tasks to be in GitHub Projects
 * Google Slides for keeping records, retros
+
+# Spoken Language:
+* English/Japanese FREE TO CHOOSE!
