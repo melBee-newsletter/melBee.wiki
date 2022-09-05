@@ -1,5 +1,3 @@
-# MeruMeru Stack
-
 # Frontend
 
 * JavaScript
