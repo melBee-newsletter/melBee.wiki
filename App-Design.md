@@ -1,20 +1,20 @@
 ## Atomic Design
-> * PAGES
-> > * Landing Page
-> > * Main Page
+* **PAGES**
+> * Landing Page
+> * Main Page
 
-> * TEMPLATES
-> > * Log In
-> > * Sign Up
-> > * Template
-> > * Editor
-> > * Preview
-> > * Receiver_Selection
-> > * Send_Complete
+* **TEMPLATES**
+> * Log In
+> * Sign Up
+> * Template
+> * Editor
+> * Preview
+> * Receiver_Selection
+> * Send_Complete
 
-> * ORGANISMS
+* **ORGANISMS**
 
-> * MODULES
+* **MODULES**
 
 > * ATOMS
 
