@@ -1,9 +1,16 @@
 ## Atomic Design
 > * PAGES
-> > * * Landing Page
-> > * * Main Page
+> > * Landing Page
+> > * Main Page
 
 > * TEMPLATES
+> > * Log In
+> > * Sign Up
+> > * Template
+> > * Editor
+> > * Preview
+> > * Receiver_Selection
+> > * Send_Complete
 
 > * ORGANISMS
 
