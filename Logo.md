@@ -1,7 +1,2 @@
+<img width="348" alt="logo" src="https://github.com/walnut07/melBee/blob/main/logo.jpg">
 
-
-
-<img width="491" alt="logo" src="https://user-images.githubusercontent.com/102370871/188390893-aeb5d6e9-0fb8-4a1c-b2d9-97ef4b7fa75e.png">
-
-
-https://www.designevo.com/apps/logo/?name=radio-receiver-and-bee
