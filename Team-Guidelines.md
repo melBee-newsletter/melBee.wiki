@@ -45,9 +45,9 @@ Please make PRs based on the steps below.
 *  Class Hours (09:00~ 17:00 Mon-Thu, 09:00~12:30 Fri)
 
 ## Stand-ups
-> * Morning Stand-up: 9:00 - (backend and frontend separate)
-> * Before Lunch Stand-up: 12:20 - (backend and frontend together)
-> * Evening Stand-up: 16:50 - (backend and frontend together)
+* Morning Stand-up: 9:00 - (backend and frontend separate)
+* Before Lunch Stand-up: 12:20 - (backend and frontend together)
+* Evening Stand-up: 16:50 - (backend and frontend together)
 
 **Break Time**
 > * 15 minutes break at 10:45 & 15:15
