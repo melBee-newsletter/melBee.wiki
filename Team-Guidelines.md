@@ -12,7 +12,8 @@ Prefix patterns
   - `refactor`: when you refactor code
 
 ## Pull Requests
-Do
+Please make PRs based on the steps below.
+
 - As soon as you start working,
   - Make a PR to a branch that you are working on
   - Merge the PR to your branch
