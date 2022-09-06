@@ -1,9 +1,9 @@
 ## Atomic Design
-* **PAGES**
-> * Landing Page
-> * Main Page
+**PAGES**
+* Landing Page
+* Main Page
 
-* **TEMPLATES**
+**TEMPLATES**
 > * Log In
 > * Sign Up
 > * Template
@@ -12,9 +12,9 @@
 > * Receiver_Selection
 > * Send_Complete
 
-* **ORGANISMS**
+**ORGANISMS**
 
-* **MODULES**
+**MODULES**
 
 > * ATOMS
 
