@@ -28,11 +28,6 @@ Prefix patterns
 ## Pull Requests
 Please make PRs based on the steps below.
 
-- As soon as you start working,
-  - Make a PR to a branch that you are working on
-  - Merge the PR to your branch
-  - Open up a PR to the `main` branch
-
 - Once you've finished working on the issue,
   - Let the Lead (Frontend Lead or Backend Lead) know so she'll review your code
   - She asks you to revise your code if your code doesn't meet requirements
