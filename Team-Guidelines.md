@@ -10,6 +10,7 @@ Prefix patterns
   - `fix`: when you fix a bug
   - `style`: when you improve code style
   - `refactor`: when you refactor code
+  - `chore`:
 
 ## Pull Requests
 Please make PRs based on the steps below.
