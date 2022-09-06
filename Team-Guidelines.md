@@ -1,15 +1,16 @@
 # Technical
 ## Branches
 ### Name
-Branch name should be a short summary of the issue you are working on.<br>
-Examples: `setup`, `login-`
+A branch name should be a short summary of the issue you are working on.<br>
+Examples: `setup`
 
 ### Commands
 - Create a new branch: `git branch NEW BRANCH NAME`
 - Switch to the new branch: `git switch NEW BRANCH NAME`
 - Make your branch updated: `git pull origin main`
 - Push your local branch to the remote environment: `git push origin YOUR BRANCH NAME`
-Once you pushed your local branch, please open up a PR based on the https://github.com/walnut07/melBee/wiki/Team-Guidelines/#Pull_Requests
+
+Once you pushed your local branch, please open up a PR based on the [Pull Requests - Team Guidelines](https://github.com/walnut07/melBee/wiki/Team-Guidelines#pull-requests)
 
 ## Commit Messages
 Commit messages should look like **`prefix: verb action`**.<br>
