@@ -1,5 +1,5 @@
 ## Atomic Design
-### <Pages>
+### </Pages>
 
 
 ## Initial Whiteboard Wireframe
