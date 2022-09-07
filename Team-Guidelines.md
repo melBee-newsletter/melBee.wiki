@@ -1,8 +1,13 @@
 # Technical
 ## Branches
 ### Name
-A branch name should be a short summary of the issue you are working on.<br>
-Examples: `setup`
+A branch name should have a prefix (frontend or backend) and a word or a short description of the task you are working on.<br>
+Examples: `frontend/LP`, `frontend/login`, `backend/database`
+
+*Caution*
+If your branch name is going to be the same as others, **please try to make them unique.**
+> e.g., If some people are working on `frontend/LP`, add your name and work on `frontend/LP-Hiro` or `frontend/LP-Tomomi`.
+
 
 ### Commands
 - Create a new branch: `git branch NEW BRANCH NAME`
