@@ -34,9 +34,9 @@ Prefix patterns
 Please make PRs based on the steps below.
 
 - Once you've finished working on the issue,
-  - Let the Lead (Frontend Lead or Backend Lead) know so she'll review your code
-  - She asks you to revise your code if your code doesn't meet requirements
-  - She'll merge your branch to the `main` branch if there's no problems
+  - Let the Lead (Frontend Lead or Backend Lead) know so they'll review your code
+  - They may ask you to revise your code if your code doesn't meet our requirements
+  - They’ll merge your branch to the `main` branch if there's no problems
 
 
 
