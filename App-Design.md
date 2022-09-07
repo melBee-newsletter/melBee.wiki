@@ -20,6 +20,7 @@
 
 **ORGANISMS**
 * Header
+* Footer
 
 **MODULES**
 * Draft_List
