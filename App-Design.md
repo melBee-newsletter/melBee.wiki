@@ -7,7 +7,7 @@
 ## Atomic Design
 **PAGES**
 * Landing Page
-* Main Page
+* Central Page (User Page)
 
 **TEMPLATES**
 * Log In
