@@ -10,22 +10,30 @@
 * Central Page (User Page)
 
 **TEMPLATES**
-* Log In
-* Sign Up
+* Login
+* Signup
 * Template
-* Editor
-* Preview
-* Receiver_Selection
-* Send_Complete
+* EditorBox
+* PreviewBox
+* Sending
+* Portal (for user info management)
+* NotLoggedIn
 
 **ORGANISMS**
 * Header
 * Footer
+* Profile
+* ContactList
+* MyTemplates
+* SentHistory
 
-**MODULES**
-* Draft_List
-* Template_List
-* Receiver_List
+**MOLECULES**
+* Template
+* SendComplete
+* Loading
+* History
+* Navigation
+* PrivacyPolicy
 
 **ATOMS**
 * Button
