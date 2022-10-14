@@ -5,27 +5,26 @@
 * HTML
 * CSS
 
-
 # Deployment
 
-* AWS (Heroku as backup)
+* Heroku
 
 # Backend
 
 * Python
-
-# Authentication
-* Firebase
+* PostgreSQL
 
 # Frontend Framework
 * React
-* Bootstrap if pressed for time
+* TinyMCE
+* TailwindCSS
 
 # Backend Framework
 * Fast API
+* SQLAlchemy
 
 # Image Upload
-* Firebase
+* TinyMCE
 
 # Data Analysis
 * Google Analytics
